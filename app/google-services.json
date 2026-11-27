@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "549187293454",
+    "project_id": "listify-ea584",
+    "storage_bucket": "listify-ea584.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:549187293454:android:6da959ff16e0908ddc475f",
+        "android_client_info": {
+          "package_name": "com.hibba.listify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdJOietRmGW2Rz1APjSa-vpAfUy0O9rfc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

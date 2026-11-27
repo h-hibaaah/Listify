@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.hibba.listify" />
+                  <option name="mobileSdkAppId" value="1:549187293454:android:6da959ff16e0908ddc475f" />
+                  <option name="projectId" value="listify-ea584" />
+                  <option name="projectNumber" value="549187293454" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
